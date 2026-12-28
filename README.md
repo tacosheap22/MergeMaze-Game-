@@ -6,11 +6,11 @@ MergeMaze is a C++11 terminal puzzle game. Push and merge number tiles to delive
 
 | Name | Student ID |
 |---|---|
-| Yau Ka Hei Alvin | 3036484795 |
-| Chan Chin Ting | 3036525678 |
-| Chen Sze Ming | 3036589076 |
-| Zhengyang Xie | 3036519978 |
-| Qian Yifan | 3036662256 |
+| Yau Ka Hei Alvin |
+| Chan Chin Ting |
+| Chen Sze Ming |
+| Zhengyang Xie |
+| Qian Yifan | 
 
 ## Run on macOS or Ubuntu
 
